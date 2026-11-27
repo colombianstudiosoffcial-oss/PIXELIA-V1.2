@@ -1,0 +1,3 @@
+# SQL note
+
+The database script already executed in the Supabase project is not bundled here as an automatic replacement migration. Verify the tables/policies before changing them. The application queries `juegos` with columns: `id,title,category,engine,description,cover_url,game_url,status,owner_id,created_at` and a relationship to `perfiles` containing `studio_name,verified`. If the executed SQL created different column names or the relation is not configured, the app may show a query error. Never expose a Supabase secret key or embed an administrator password in client code. Admin privileges should be assigned in a trusted server-side function or protected database role, not by matching an email in browser JavaScript.
